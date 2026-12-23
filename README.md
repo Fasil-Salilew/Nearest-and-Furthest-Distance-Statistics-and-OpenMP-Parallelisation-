@@ -1,0 +1,2 @@
+# Nearest-and-Furthest-Distance-Statistics-and-OpenMP-Parallelisation-
+Serial and parallel C++(OpenMP)implementation and report computing nearest- and furthest-neighbour distances (L2 Euclidean and L1 Manhattan) for N objects in a unit square via a naive all-pairs algorithm. Includes correctness checks,serial-vs-parallel verification, distance distributions, analytic comparisons, and thread/schedule scaling benchmarks
